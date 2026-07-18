@@ -2,7 +2,7 @@
 
 **An AI-powered app that turns any subreddit into a structured daily digest — built to show how tool use lets a small model punch above its weight.**
 
-🔗 **[Try the live app on Hugging Face Spaces](YOUR-HF-SPACE-URL)**
+🔗 **[Try the live app on Hugging Face Spaces](https://huggingface.co/spaces/ailinnesse/Subreddit_Pulse)**
 
 ![Subreddit Pulse screenshot](assets/screenshot.png)
 
